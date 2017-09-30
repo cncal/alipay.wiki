@@ -21,7 +21,7 @@ class AlipayController extends Controller
            // Order description.
            'description' => 'nullable',
            // The total amount of the order is in yuan with accuracy of two decimal places.
-           'total_amount' => 'required|between:0.01,100000000',
+           'total_amount' => 'required|numeric|between:0.01,100000000',
        ]);
        
        $data = $request->only(['out_trade_no', 'title', 'description', 'total_amount']);
