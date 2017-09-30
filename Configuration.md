@@ -28,4 +28,4 @@ return [
 * `charset`: Only GBK and UTF-8 is supported. 
 * `sign_type`: The signature algorithm type is used to generate merchant keys. Only RSA and RSA2 is supported so far, and RSA2 is recommended.
 * `notify_url`: The url which will be called by alipay server asynchronously via POST method when your customers pay successfully. **Ensure the url is available, especially when your website has an authentication guard**.
-* `return_url`: The url which will be called by alipay server synchronously via GET method. Do not stick any parameters, like `?date=***`, to this url. If you have to, a solution is available and i will take about that later.
+* `return_url`: The url which will be called by alipay server synchronously via GET method. Do not stick any parameters, like `?date=***`, to this url. If you have to, unset them before do Alipay::check.
